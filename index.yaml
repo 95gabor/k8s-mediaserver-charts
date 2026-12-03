@@ -9369,6 +9369,29 @@ entries:
     version: 0.10.2
   plex:
   - apiVersion: v2
+    appVersion: 1.43.6
+    created: "2026-12-03T17:19:58.228327319Z"
+    description: A Helm chart for Plex Media Server
+    digest: 767f50437d5c97b7dc053b54829060241324a6952d2ec92e83c27cf48147bd52
+    home: https://www.plex.tv/
+    icon: https://simpleicons.org/icons/plex.svg
+    keywords:
+    - plex
+    - media
+    - server
+    - streaming
+    - video
+    maintainers:
+    - name: 95gabor
+    name: plex
+    sources:
+    - https://github.com/plexinc/pms-docker
+    - https://github.com/95gabor/k8s-mediaserver-charts
+    type: application
+    urls:
+    - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/plex-0.1.18/plex-0.1.18.tgz
+    version: 0.1.18
+  - apiVersion: v2
     appVersion: 1.43.5
     created: "2026-11-14T21:31:16.469287352Z"
     description: A Helm chart for Plex Media Server
@@ -14060,4 +14083,4 @@ entries:
     urls:
     - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/transmission-0.1.1.tgz
     version: 0.1.1
-generated: "2026-11-25T17:02:37.502682639Z"
+generated: "2026-12-03T17:19:58.228826852Z"
