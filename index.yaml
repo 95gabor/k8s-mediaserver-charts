@@ -3,6 +3,29 @@ entries:
   jackett:
   - apiVersion: v2
     appVersion: 0.25.34
+    created: "2026-12-11T07:47:40.319474215Z"
+    description: A Helm chart for Jackett
+    digest: d3ac7f0cc1a32ec3ef3eb0bd680fe824368cd8e5d684d1c0af0fa7e822ebd514
+    home: https://github.com/Jackett/Jackett
+    icon: https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/jackett-logo.png
+    keywords:
+    - jackett
+    - torrent
+    - tracker
+    - indexer
+    - media
+    maintainers:
+    - name: 95gabor
+    name: jackett
+    sources:
+    - https://github.com/Jackett/Jackett
+    - https://github.com/95gabor/k8s-mediaserver-charts
+    type: application
+    urls:
+    - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/jackett-0.1.97/jackett-0.1.97.tgz
+    version: 0.1.97
+  - apiVersion: v2
+    appVersion: 0.25.34
     created: "2026-11-25T16:56:05.081772355Z"
     description: A Helm chart for Jackett
     digest: 2603f63a0c4d60d52fe6cb6ee14f980982dbcf34d92ef0197b7157c02eec11b0
@@ -2118,6 +2141,29 @@ entries:
     - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/jackett-0.1.1.tgz
     version: 0.1.1
   jellyfin:
+  - apiVersion: v2
+    appVersion: 10.11.11
+    created: "2026-12-11T07:47:40.551776102Z"
+    description: A Helm chart for Jellyfin
+    digest: d35b9b77031a7cce9e61a04232a217d0ae1e8d9f6b24e72b5e1651c474bb2761
+    home: https://jellyfin.org/
+    icon: https://raw.githubusercontent.com/jellyfin/jellyfin-ux/master/branding/SVG/icon-transparent.svg
+    keywords:
+    - jellyfin
+    - media
+    - server
+    - streaming
+    - open-source
+    maintainers:
+    - name: 95gabor
+    name: jellyfin
+    sources:
+    - https://github.com/jellyfin/jellyfin
+    - https://github.com/95gabor/k8s-mediaserver-charts
+    type: application
+    urls:
+    - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/jellyfin-0.1.22/jellyfin-0.1.22.tgz
+    version: 0.1.22
   - apiVersion: v2
     appVersion: 10.11.11
     created: "2026-11-14T21:31:16.308997258Z"
@@ -9370,6 +9416,29 @@ entries:
   plex:
   - apiVersion: v2
     appVersion: 1.43.6
+    created: "2026-12-11T07:47:40.749557594Z"
+    description: A Helm chart for Plex Media Server
+    digest: a45e7d66c18f7fc0202ab51436a391099c4c8720b4c47ad8abe9dd3ab808515e
+    home: https://www.plex.tv/
+    icon: https://simpleicons.org/icons/plex.svg
+    keywords:
+    - plex
+    - media
+    - server
+    - streaming
+    - video
+    maintainers:
+    - name: 95gabor
+    name: plex
+    sources:
+    - https://github.com/plexinc/pms-docker
+    - https://github.com/95gabor/k8s-mediaserver-charts
+    type: application
+    urls:
+    - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/plex-0.1.19/plex-0.1.19.tgz
+    version: 0.1.19
+  - apiVersion: v2
+    appVersion: 1.43.6
     created: "2026-12-03T17:19:58.228327319Z"
     description: A Helm chart for Plex Media Server
     digest: 767f50437d5c97b7dc053b54829060241324a6952d2ec92e83c27cf48147bd52
@@ -9714,6 +9783,29 @@ entries:
     - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/plex-0.1.1.tgz
     version: 0.1.1
   prowlarr:
+  - apiVersion: v2
+    appVersion: 3.1.0
+    created: "2026-12-11T07:47:40.978311692Z"
+    description: A Helm chart for Prowlarr
+    digest: ce374bba5b3f2a8baffc4ac0a52037b199ebe9935964965a8544b8271816de7b
+    home: https://github.com/Prowlarr/Prowlarr
+    icon: https://raw.githubusercontent.com/Prowlarr/Prowlarr/develop/Logo/256.png
+    keywords:
+    - prowlarr
+    - indexer
+    - tracker
+    - pvr
+    - media
+    maintainers:
+    - name: 95gabor
+    name: prowlarr
+    sources:
+    - https://github.com/Prowlarr/Prowlarr
+    - https://github.com/95gabor/k8s-mediaserver-charts
+    type: application
+    urls:
+    - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/prowlarr-0.1.23/prowlarr-0.1.23.tgz
+    version: 0.1.23
   - apiVersion: v2
     appVersion: 3.1.0
     created: "2026-11-25T16:56:05.35578646Z"
@@ -10177,6 +10269,29 @@ entries:
   radarr:
   - apiVersion: v2
     appVersion: 7.0.3
+    created: "2026-12-11T07:47:41.194246351Z"
+    description: A Helm chart for Radarr
+    digest: 4c7fce213a94d6a959a5b77207074b73b338cbe77a9399f1876f988130e5a511
+    home: https://radarr.video/
+    icon: https://raw.githubusercontent.com/Radarr/Radarr/develop/Logo/256.png
+    keywords:
+    - radarr
+    - movies
+    - tracker
+    - media
+    - automation
+    maintainers:
+    - name: 95gabor
+    name: radarr
+    sources:
+    - https://github.com/Radarr/Radarr
+    - https://github.com/95gabor/k8s-mediaserver-charts
+    type: application
+    urls:
+    - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/radarr-0.1.22/radarr-0.1.22.tgz
+    version: 0.1.22
+  - apiVersion: v2
+    appVersion: 7.0.3
     created: "2026-11-21T17:38:59.05341986Z"
     description: A Helm chart for Radarr
     digest: abde61620d6df491a4157c9206029bd83a7c2ae0ebbbd4530b072e5fcf5948f5
@@ -10615,6 +10730,29 @@ entries:
   sabnzbd:
   - apiVersion: v2
     appVersion: 5.1.3
+    created: "2026-12-11T07:47:41.451635343Z"
+    description: A Helm chart for SABnzbd
+    digest: d0b6f3938b2e94a3c215028e6c420f2e3848484ae7682bd43152109bb8fb1caf
+    home: https://sabnzbd.org/
+    icon: https://media.sys.truenas.net/apps/sabnzbd/icons/icon.svg
+    keywords:
+    - sabnzbd
+    - usenet
+    - nzb
+    - download
+    - media
+    maintainers:
+    - name: 95gabor
+    name: sabnzbd
+    sources:
+    - https://github.com/sabnzbd/sabnzbd
+    - https://github.com/95gabor/k8s-mediaserver-charts
+    type: application
+    urls:
+    - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/sabnzbd-0.1.22/sabnzbd-0.1.22.tgz
+    version: 0.1.22
+  - apiVersion: v2
+    appVersion: 5.1.3
     created: "2026-11-14T21:31:16.916621225Z"
     description: A Helm chart for SABnzbd
     digest: c77bf7570ca7bf3528ea0502c09c12753f1d01b0b72df37d779057abcdeb1001
@@ -11051,6 +11189,30 @@ entries:
     - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/sabnzbd-0.1.1.tgz
     version: 0.1.1
   seerr:
+  - apiVersion: v2
+    appVersion: v3.5.2
+    created: "2026-12-11T07:47:41.71559689Z"
+    description: A Helm chart for Seerr
+    digest: a4b9665f5c91fcdc039dee576614600dbfd95ead6243c14fc819e6c05379a9d1
+    home: https://github.com/seerr-team/seerr
+    icon: https://raw.githubusercontent.com/seerr-team/seerr/main/public/logo_full.svg
+    keywords:
+    - seerr
+    - media
+    - request
+    - discovery
+    - plex
+    - jellyfin
+    maintainers:
+    - name: 95gabor
+    name: seerr
+    sources:
+    - https://github.com/seerr-team/seerr
+    - https://github.com/95gabor/k8s-mediaserver-charts
+    type: application
+    urls:
+    - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/seerr-0.1.96/seerr-0.1.96.tgz
+    version: 0.1.96
   - apiVersion: v2
     appVersion: v3.5.2
     created: "2026-11-14T21:33:12.059073659Z"
@@ -13238,6 +13400,30 @@ entries:
   sonarr:
   - apiVersion: v2
     appVersion: 4.0.20
+    created: "2026-12-11T07:47:41.910965031Z"
+    description: A Helm chart for Sonarr
+    digest: 2518753dd6eb27b30b123d62667624f68136539b518c97b4c21a74fd5660a09c
+    home: https://sonarr.tv/
+    icon: https://raw.githubusercontent.com/Sonarr/Sonarr/develop/Logo/256.png
+    keywords:
+    - sonarr
+    - tv
+    - series
+    - tracker
+    - media
+    - automation
+    maintainers:
+    - name: 95gabor
+    name: sonarr
+    sources:
+    - https://github.com/Sonarr/Sonarr
+    - https://github.com/95gabor/k8s-mediaserver-charts
+    type: application
+    urls:
+    - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/sonarr-0.1.21/sonarr-0.1.21.tgz
+    version: 0.1.21
+  - apiVersion: v2
+    appVersion: 4.0.20
     created: "2026-11-21T17:38:59.331947576Z"
     description: A Helm chart for Sonarr
     digest: fb8dd955976f4f3f8d9676b91781a88422781f901e795f08791b8f5afd7a0c6e
@@ -13671,6 +13857,29 @@ entries:
   transmission:
   - apiVersion: v2
     appVersion: 4.1.4
+    created: "2026-12-11T07:47:42.110332255Z"
+    description: A Helm chart for Transmission
+    digest: 8e9eba77a653c18d8a418c7dc989a8b4390f831e515be003317b3b177a1e86d4
+    home: https://transmissionbt.com/
+    icon: https://simpleicons.org/icons/transmission.svg
+    keywords:
+    - transmission
+    - torrent
+    - bittorrent
+    - download
+    - media
+    maintainers:
+    - name: 95gabor
+    name: transmission
+    sources:
+    - https://github.com/transmission/transmission
+    - https://github.com/95gabor/k8s-mediaserver-charts
+    type: application
+    urls:
+    - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/transmission-0.1.23/transmission-0.1.23.tgz
+    version: 0.1.23
+  - apiVersion: v2
+    appVersion: 4.1.4
     created: "2026-11-14T21:31:17.405858157Z"
     description: A Helm chart for Transmission
     digest: 648c528e87a96be26a7e481eb7f6b9cd279af6379c07a0da9c24ef2b45244a53
@@ -14083,4 +14292,4 @@ entries:
     urls:
     - https://github.com/95gabor/k8s-mediaserver-charts/releases/download/transmission-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-03T17:19:58.228826852Z"
+generated: "2026-12-11T07:47:42.111646006Z"
