@@ -24,7 +24,7 @@ general:
   initContainer:
     # https://hub.docker.com/_/ubuntu/tags
     image: docker.io/ubuntu
-    tag: "26.04@sha256:c098726dd9b9733f3e885f8de0ef375206a311b0a317eadc40d347b1115fb944"
+    tag: "26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd"
     # Set to false if cluster enforces non-root policy
     # Note: When false, init container cannot chown root-owned files
     # fsGroup will handle group ownership automatically

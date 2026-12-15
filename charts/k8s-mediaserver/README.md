@@ -79,7 +79,7 @@ helm uninstall k8s-mediaserver -n k8s-mediaserver
 | general.ingress_host | string | `"k8s-mediaserver.k8s.test"` |  |
 | general.initContainer.image | string | `"docker.io/ubuntu"` |  |
 | general.initContainer.runAsRoot | bool | `true` |  |
-| general.initContainer.tag | string | `"26.04@sha256:c098726dd9b9733f3e885f8de0ef375206a311b0a317eadc40d347b1115fb944"` |  |
+| general.initContainer.tag | string | `"26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd"` |  |
 | general.jellyfin_ingress_host | string | `"k8s-jelly.k8s.test"` |  |
 | general.nodeSelector | object | `{}` |  |
 | general.plex_ingress_host | string | `"k8s-plex.k8s.test"` |  |
