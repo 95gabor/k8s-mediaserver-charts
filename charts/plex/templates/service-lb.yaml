@@ -19,6 +19,9 @@ spec:
       protocol: TCP
       name: plex-port
   loadBalancerIP: {{ .Values.service.extraLbService.loadBalancerIP }}
+  {{- with .Values.service.extraLbService.externalTrafficPolicy }}
+  externalTrafficPolicy: {{ . }}
+  {{- end }}
   selector:
     app: plex
 {{ end }}

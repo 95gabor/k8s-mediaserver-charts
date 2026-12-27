@@ -1,6 +1,6 @@
 # plex
 
-![Version: 0.1.19](https://img.shields.io/badge/Version-0.1.19-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.43.6](https://img.shields.io/badge/AppVersion-1.43.6-informational?style=flat-square)
+![Version: 0.1.20](https://img.shields.io/badge/Version-0.1.20-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.43.6](https://img.shields.io/badge/AppVersion-1.43.6-informational?style=flat-square)
 
 A Helm chart for Plex Media Server
 
@@ -76,6 +76,7 @@ helm uninstall plex -n plex
 | resources | object | `{}` |  |
 | service.extraLbService.annotations | object | `{}` |  |
 | service.extraLbService.enabled | bool | `false` |  |
+| service.extraLbService.externalTrafficPolicy | string | `""` | Set to `Local` to keep the client source IP (Plex then sees who connects), empty uses the cluster default |
 | service.extraLbService.loadBalancerIP | string | `nil` |  |
 | service.extraLbService.port | int | `80` |  |
 | service.nodePort | string | `nil` |  |

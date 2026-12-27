@@ -53,6 +53,8 @@ service:
     annotations: {}
     port: 80
     loadBalancerIP:
+    # -- Set to `Local` to keep the client source IP (Plex then sees who connects), empty uses the cluster default
+    externalTrafficPolicy: ""
 
 ingress:
   enabled: true
