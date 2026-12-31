@@ -2,8 +2,8 @@ apiVersion: v2
 name: sabnzbd
 description: A Helm chart for SABnzbd
 type: application
-version: 0.1.23
-appVersion: 5.2.0
+version: 0.1.24
+appVersion: 5.2.1
 icon: https://media.sys.truenas.net/apps/sabnzbd/icons/icon.svg
 home: https://sabnzbd.org/
 sources:
